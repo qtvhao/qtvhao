@@ -18,3 +18,11 @@ You can click the Preview link to take a look at your changes.
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=nomic-ai/gpt4all,hwchase17/langchain&type=Date)](https://star-history.com/#nomic-ai/gpt4all&hwchase17/langchain&Date)
+
+## Anthropic receipts
+
+![Anthropic receipts in Gmail](Screenshot%202026-12-20%20at%2011.55.19.png)
+
+![Invoice 3GBTOBEO-0001](Invoice-3GBTOBEO-0001.png)
+
+![Receipt 2431-9963-1511](Receipt-2431-9963-1511.png)
